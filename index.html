@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light">
+<title>Sasha Beauty, ноябрь</title>
+<meta name="description" content="Отчёт по Google Ads за ноябрь 2026: что сделали, какие результаты, план на декабрь.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23091D3E'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%2333B9CB'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --navy:#091D3E; --cyan:#33B9CB; --cyan-deep:#1980A2; --cyan-text:#146783;
+  --paper:#ffffff; --off:#f4f7fa; --ink:#091D3E; --muted:#4f5f7a; --line:#dde4ee; --slate:#8a94a6;
+  --maxw:880px; --gut:16px;
+}
+*{box-sizing:border-box}
+html{overflow-x:clip;scroll-behavior:smooth}
+body{margin:0;overflow-x:clip;background:var(--off);color:var(--ink);font:400 16px/1.6 'Rubik',system-ui,sans-serif;text-wrap:pretty;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Jost',sans-serif;margin:0;text-wrap:balance;color:var(--navy)}
+a{color:var(--cyan-text);text-underline-offset:3px}
+a:hover{color:var(--navy)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--cyan-deep);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--gut)}
+.num{font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.topbar{background:var(--paper);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font:600 17px/1.2 'Jost',sans-serif}
+.brand i{width:9px;height:9px;border-radius:50%;background:var(--cyan);display:block}
+.topbar span.meta{color:var(--muted);font-size:14px;text-align:right}
+
+header.top{padding:clamp(40px,7vw,72px) 0 clamp(28px,5vw,44px)}
+.eyebrow{font:500 14px/1.4 'Rubik',sans-serif;color:var(--cyan-text);letter-spacing:.04em;text-transform:uppercase;margin:0 0 14px}
+h1{font-size:clamp(2rem,6.2vw,3.4rem);line-height:1.04;letter-spacing:-.015em;font-weight:700;max-width:16ch}
+.lede{font-size:clamp(1.05rem,2.6vw,1.25rem);line-height:1.55;max-width:56ch;margin:20px 0 0;color:var(--ink)}
+.figs{display:flex;flex-wrap:wrap;gap:10px 40px;margin:32px 0 0;padding:20px 0 0;border-top:1px solid var(--line)}
+.figs div{min-width:0}
+.figs dt{font-size:14px;color:var(--muted);margin:0}
+@media(max-width:520px){.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}}
+.figs dd{margin:2px 0 0;font:700 clamp(1.7rem,5vw,2.4rem)/1.1 'Jost',sans-serif;letter-spacing:-.01em;white-space:nowrap}
+.figs dd small{font:500 14px/1.3 'Rubik',sans-serif;color:var(--muted);letter-spacing:0}
+
+main{padding-bottom:56px}
+section{padding:clamp(28px,5vw,48px) 0 0}
+h2{font-size:clamp(1.5rem,4.2vw,2.1rem);line-height:1.12;font-weight:700;margin-bottom:14px}
+h3{font-size:1.15rem;line-height:1.25;font-weight:600;margin:0 0 6px}
+p{margin:0 0 14px;max-width:68ch}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3.5vw,28px)}
+
+/* charts */
+.charts{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin-top:20px}
+@media(min-width:760px){.charts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.chart h3{font-size:1rem;margin-bottom:2px}
+.chart .sub{font-size:14px;color:var(--muted);margin:0 0 16px}
+.bars{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.bars li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:baseline}
+.bars .lbl{font-size:15px;min-width:0}
+.bars .val{font:600 15px/1.2 'Rubik',sans-serif;text-align:right;white-space:nowrap}
+.track{display:block;grid-column:1 / -1;height:12px;background:var(--off);border-radius:6px;overflow:hidden}
+.bar{display:block;height:100%;border-radius:0 6px 6px 0;min-width:0}
+.bar.spend{background:var(--slate)}
+.bar.book{background:var(--cyan-deep)}
+.bar.zero{width:0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0 0;font-size:14px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:14px;height:10px;border-radius:3px;display:inline-block}
+.key{margin:0 0 18px;font-size:20px;line-height:1.45;background:var(--off);border:1px solid var(--line);border-radius:12px;padding:18px 20px;max-width:none}
+.key p{margin:0 0 10px}.key p:last-child{margin:0}.key strong{font-weight:700}
+.key .sm{font-size:16px;color:var(--muted)}
+.note{margin-top:18px;font-size:15px;color:var(--ink);background:var(--off);border:1px solid var(--line);border-radius:12px;padding:14px 16px;max-width:none}
+
+/* cost */
+.cost{margin-top:20px}
+.costs{list-style:none;margin:12px 0 0;padding:0}
+.costs li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.costs li:last-child{border-bottom:0}
+.srcs{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 24px}
+@media(max-width:620px){.srcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.srcs li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:4px 0}
+/* table */
+.tablewrap{margin-top:20px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:12px 10px;text-align:right;border-bottom:1px solid var(--line);vertical-align:top}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+th{font-weight:500;color:var(--muted);font-size:14px;white-space:nowrap}
+td:last-child,th:last-child{padding-right:0}
+tfoot td{font-weight:600;border-bottom:0}
+@media(max-width:560px){
+  table,thead,tbody,tfoot,tr,td,th{display:block}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  tr{padding:12px 0;border-bottom:1px solid var(--line)}
+  td{border:0;padding:3px 0;display:flex;justify-content:space-between;gap:16px;text-align:right}
+  td:first-child{font-weight:600;text-align:left;padding-bottom:6px}
+  td[data-l]::before{content:attr(data-l);color:var(--muted);text-align:left}
+  tfoot tr{border-bottom:0}
+}
+
+/* done list */
+.done{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.done{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.done li:last-child:nth-child(odd){grid-column:1 / -1}
+.done li{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.done h3{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.tag{font:500 13px/1.2 'Rubik',sans-serif;color:var(--cyan-text);background:#e6f4f8;border-radius:6px;padding:4px 10px;white-space:nowrap}
+.done p{font-size:15px;margin:0;max-width:none}
+
+/* plan */
+.plan{list-style:none;margin:20px 0 0;padding:0;border-top:1px solid var(--line)}
+.plan li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.plan time{font:600 1.15rem/1.3 'Jost',sans-serif;color:var(--cyan-text)}
+.plan p{margin:0;max-width:none}
+@media(max-width:520px){.plan li{grid-template-columns:minmax(0,1fr)}}
+
+.ask{scroll-margin-top:16px;margin-top:20px;background:var(--paper);border:2px solid var(--navy);border-radius:14px;padding:clamp(18px,3.5vw,28px)}
+.ask ol{margin:10px 0 0;padding-left:22px}
+.ask li{margin:0 0 10px;max-width:64ch}
+.ask li::marker{font-weight:600;color:var(--cyan-text)}
+
+.foot{margin-top:48px;padding:24px 0 40px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.foot p{max-width:none;margin:0 0 8px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:500;margin-top:6px}
+.btn:hover{background:var(--cyan-deep);color:#fff}
+.btn:active{transform:translateY(1px)}
+
+@media(prefers-reduced-motion:no-preference){
+  .bar{transform-origin:left;animation:grow .7s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <div class="brand"><i aria-hidden="true"></i>Sterling Lab</div>
+  <span class="meta">Sasha Beauty · Google Ads</span>
+</div></div>
+
+<div class="wrap">
+<header class="top">
+  <p class="eyebrow">Отчёт за ноябрь 2026</p>
+  <h1>76 онлайн-записей за $645 рекламы</h1>
+  <p class="lede">Три четверти записей принесла реклама по названию салона. Новые клиенты идут через общую кампанию, ресницы с 24 ноября получили собственную. Лазер за месяц записей с рекламы не дал, ниже его разбор и план на декабрь. <a href="#ask">От вас нужно три ответа</a>.</p>
+  <dl class="figs" aria-label="Итоги месяца">
+    <div><dt>Расход</dt><dd class="num">$645</dd></div>
+    <div><dt>Онлайн-записи</dt><dd class="num">76 <small>на $8 585</small></dd><dt style="margin-top:2px">44 подтверждены Google Analytics</dt></div>
+    <div><dt>Цена записи</dt><dd class="num">≈ $8,5</dd></div>
+    <div><dt>Звонки (от минуты)</dt><dd class="num">2</dd></div>
+  </dl>
+</header>
+
+<main>
+<section id="results" aria-labelledby="h-results">
+  <h2 id="h-results">Куда ушёл бюджет и откуда записи</h2>
+  <p>Данные с 1 по 30 ноября, в долларах, без НДС. Записи считаем по дате записи. Google дозаписывает конверсии за последние дни, поэтому не все записи могли подтянуться и цифры месяца могут немного вырасти.</p>
+
+  <div class="key">
+    <p><strong>Из рекламы пришло 76 онлайн-записей</strong> на $8 585 при расходе $645 (данные Google Ads). Из них 44 записи Google Analytics подтвердил точно: клик по рекламе и запись в одну сессию.</p>
+    <p><strong>Новые клиенты:</strong> около трети записей из бренд-кампании сделали новые клиенты салона (примерно 8 из 28). Для ноября это 14–20 новых клиентов.</p>
+    <p class="sm">Это оценка, Meevo не хранит источник записи. Если новых клиентов станет меньше, причина может быть в том, что мы сузили показ услуг: остановили маникюр (02.11), убрали из общей кампании группы маникюра и воска, ресницы вынесли в отдельную кампанию.</p>
+  </div>
+
+  <div class="card">
+    <div class="charts">
+      <div class="chart">
+        <h3>Расход, $</h3>
+        <p class="sub">Всего $645</p>
+        <ul class="bars">
+          <li><span class="lbl">Общая кампания</span><span class="val num">247</span><span class="track"><span class="bar spend" style="width:100%"></span></span></li>
+          <li><span class="lbl">Лазер</span><span class="val num">191</span><span class="track"><span class="bar spend" style="width:77.2%"></span></span></li>
+          <li><span class="lbl">Защита бренда</span><span class="val num">161</span><span class="track"><span class="bar spend" style="width:65.1%"></span></span></li>
+          <li><span class="lbl">Ресницы (с 24.11)</span><span class="val num">42</span><span class="track"><span class="bar spend" style="width:17%"></span></span></li>
+          <li><span class="lbl">Маникюр и педикюр (остановлен 02.11)</span><span class="val num">4</span><span class="track"><span class="bar spend" style="width:1.6%"></span></span></li>
+        </ul>
+      </div>
+      <div class="chart">
+        <h3>Онлайн-записи</h3>
+        <p class="sub">Всего 76</p>
+        <ul class="bars">
+          <li><span class="lbl">Общая кампания</span><span class="val num">17</span><span class="track"><span class="bar book" style="width:29.8%"></span></span></li>
+          <li><span class="lbl">Лазер</span><span class="val num">0</span><span class="track"><span class="bar book zero"></span></span></li>
+          <li><span class="lbl">Защита бренда</span><span class="val num">57</span><span class="track"><span class="bar book" style="width:100%"></span></span></li>
+          <li><span class="lbl">Ресницы (с 24.11)</span><span class="val num">1</span><span class="track"><span class="bar book" style="width:1.8%"></span></span></li>
+          <li><span class="lbl">Маникюр и педикюр (остановлен 02.11)</span><span class="val num">1</span><span class="track"><span class="bar book" style="width:1.8%"></span></span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legend" aria-hidden="true"><span><i style="background:var(--slate)"></i>расход</span><span><i style="background:var(--cyan-deep)"></i>записи</span></p>
+  </div>
+
+  <div class="card cost">
+    <h3>Цена одной записи</h3>
+    <ul class="costs">
+      <li><span>Защита бренда</span><strong class="num">≈ $2,8</strong></li>
+      <li><span>Общая кампания</span><strong class="num">≈ $14,5</strong></li>
+      <li><span>Ресницы (с 24.11)</span><strong class="num">$42, одна запись</strong></li>
+      <li><span>Лазер</span><strong class="num">записей нет</strong></li>
+    </ul>
+  </div>
+
+  <div class="note">
+    <p style="margin:0 0 8px"><strong>Как читать записи.</strong> Сумма записи – цена услуг в момент бронирования, а не оплаченная выручка. Из рекламы пришло 76 записей. Цифры 76 и 44 считают по-разному. 76 считает Google Ads: он засчитывает рекламе и тех, кто кликнул раньше, а записался позже другим путём (через карточку Google, прямой заход). 44 записи из этих 76 подтверждает Google Analytics: человек кликнул по рекламе и записался в ту же сессию (на $4 946). Остальные около 30 Analytics не подтвердил. Часть записей Analytics не видит вовсе.</p>
+    <p style="margin:0">Всего на сайте в ноябре было 255 онлайн-записей:</p>
+    <ul class="srcs num">
+      <li><span>Карточка Google</span><strong>60</strong></li>
+      <li><span>Прямые заходы</span><strong>52</strong></li>
+      <li><span>Поиск Google</span><strong>46</strong></li>
+      <li><span>Реклама (подтверждено Analytics)</span><strong>44</strong></li>
+      <li><span>Ссылки с вашего сайта</span><strong>19</strong></li>
+      <li><span>Instagram</span><strong>16</strong></li>
+    </ul>
+    <p style="margin:10px 0 0">Meevo не хранит источник записи, поэтому точно связать запись с рекламой нельзя. Часть записей Analytics не видит вовсе.</p>
+  </div>
+</section>
+
+<section id="clients" aria-labelledby="h-clients">
+  <h2 id="h-clients">Откуда приходят клиенты</h2>
+  <p><strong>Как работает бренд-кампания.</strong> Человек увидел Sasha Beauty в баннере общей кампании, в карточке салона на Google Картах или в Instagram и ничего не записал. Позже он ввёл в Google «Sasha Beauty», нажал на наше объявление и записался. Google засчитывает запись бренд-кампании, хотя познакомили человека с салоном баннеры и карточка. Поэтому бренд выглядит очень дешёвым (≈ $2,8 за запись), а общая кампания дороже (≈ $14,5). Оценивать их надо вместе: $408 расхода на оба направления дали 74 записи.</p>
+
+  <div class="card">
+    <div class="charts">
+      <div class="chart">
+        <h3>Общая кампания по услугам: расход, $</h3>
+        <p class="sub">Всего $247</p>
+        <ul class="bars">
+<li><span class="lbl">Ресницы, «Lash – 15% Off»</span><span class="val num">129</span><span class="track"><span class="bar spend" style="width:100.0%"></span></span></li>
+<li><span class="lbl">Корейская ламинация</span><span class="val num">73</span><span class="track"><span class="bar spend" style="width:56.7%"></span></span></li>
+<li><span class="lbl">Лазер</span><span class="val num">45</span><span class="track"><span class="bar spend" style="width:34.6%"></span></span></li>
+<li><span class="lbl">Депиляция воском</span><span class="val num">0</span><span class="track"><span class="bar spend zero"></span></span></li>
+<li><span class="lbl">Маникюр</span><span class="val num">0</span><span class="track"><span class="bar spend zero"></span></span></li>
+        </ul>
+      </div>
+      <div class="chart">
+        <h3>Записи по услугам</h3>
+        <p class="sub">Всего 18 (17 записей и 1 звонок)</p>
+        <ul class="bars">
+<li><span class="lbl">Ресницы, «Lash – 15% Off»</span><span class="val num">12</span><span class="track"><span class="bar book" style="width:100.0%"></span></span></li>
+<li><span class="lbl">Корейская ламинация</span><span class="val num">2</span><span class="track"><span class="bar book" style="width:16.7%"></span></span></li>
+<li><span class="lbl">Лазер</span><span class="val num">3</span><span class="track"><span class="bar book" style="width:25.0%"></span></span></li>
+<li><span class="lbl">Депиляция воском</span><span class="val num">1</span><span class="track"><span class="bar book" style="width:8.3%"></span></span></li>
+<li><span class="lbl">Маникюр</span><span class="val num">0</span><span class="track"><span class="bar book zero"></span></span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legend" aria-hidden="true"><span><i style="background:var(--slate)"></i>расход</span><span><i style="background:var(--cyan-deep)"></i>записи</span></p>
+  </div>
+  <p>Почти всё, что делает общая кампания, это ресницы: 14 из 18 записей и $1 538 из $1 935. Три записи у лазера: средний чек $92 ниже цены пробного визита, поэтому проверяем, что именно записали. Запись воском появилась позже, чем клик. Группы «Маникюр» и «Депиляция воском» почти сразу отключили, когда выяснили актуальные услуги салона.</p>
+
+  <div class="card cost">
+    <h3>Онлайн-записи в Meevo и новые клиенты по неделям</h3>
+    <ul class="costs">
+<li><span>12–18.10</span><strong class="num">91 записей, 17 новых (19%)</strong></li>
+<li><span>19–25.10</span><strong class="num">86 записей, 12 новых (14%)</strong></li>
+<li><span>26.10–01.11</span><strong class="num">67 записей, 17 новых (25%)</strong></li>
+<li><span>02–08.11</span><strong class="num">81 записей, 12 новых (15%)</strong></li>
+<li><span>09–22.11 (две недели вместе, по отдельности выгрузить не удалось)</span><strong class="num">168 записей, 25 новых (15%)</strong></li>
+<li><span>23–29.11</span><strong class="num">79 записей, 18 новых (23%)</strong></li>
+    </ul>
+  </div>
+  <p>Три недели с 19.10 против трёх недель с 09.11: онлайн-записей 234 и 247 (+6%), новых клиентов 41 и 48 (+17%). Записей держится 80–85 в неделю, новых около 15 в неделю: каждый пятый–шестой. Meevo показывает новых клиентов только среди онлайн-записей. Работу в кабинете мы начали в начале октября (бренд-кампания 08.10), поэтому сравнивать надо с тем, что было до. Новых клиентов в Meevo до 12.10 выгрузить пока не удалось: вход в Meevo не сработал. Общее число онлайн-записей на сайте до начала работы видно в Google Analytics (ниже). С июня оно держалось на 235–245 в месяц, в октябре 262, в ноябре 255. Сверили с Meevo: с 19.10 по 29.11 Analytics насчитал 361 запись, а Meevo 481, то есть Analytics видит около трёх четвертей (даты считаются по-разному: в Analytics день записи, в Meevo день визита). Поэтому цифры по месяцам неполные, но сравнивать их между собой можно. Для июня–сентября доля могла быть другой: учёт записей мы правили в начале октября.</p>
+
+  <div class="card cost">
+    <h3>Онлайн-записи на сайте по месяцам (Google Analytics)</h3>
+    <ul class="costs">
+<li><span>Июн 2026</span><strong class="num">242</strong></li>
+<li><span>Июл 2026</span><strong class="num">246</strong></li>
+<li><span>Авг 2026</span><strong class="num">235</strong></li>
+<li><span>Сен 2026</span><strong class="num">237</strong></li>
+<li><span>Окт 2026</span><strong class="num">262</strong></li>
+<li><span>Ноя 2026</span><strong class="num">255</strong></li>
+    </ul>
+  </div>
+</section>
+
+<section id="laser" aria-labelledby="h-laser">
+  <h2 id="h-laser">Почему не идёт лазер</h2>
+  <p>Это гипотезы, проверим к 10.12.</p>
+  <ul>
+    <li><strong>Мало кликов.</strong> 76 кликов за месяц при показах около 10% от возможных. При типичной конверсии 2–3% ожидалось одна–две записи, поэтому ноль из 76 ещё не доказывает, что объявления плохие.</li>
+    <li><strong>Дорогое решение.</strong> Пробный визит $165, пакет $1 200. Такие услуги часто начинаются со звонка или сообщения, а не с онлайн-записи, и мы эти обращения не видим.</li>
+    <li><strong>Страница.</strong> Из 70 визитов на страницу лазера одна форма начата и одна отправлена. Возможно, она не подводит к записи.</li>
+    <li><strong>Бюджет.</strong> Поиск по лазеру потратил $191 (30% бюджета) и дал ноль записей. В общей кампании на лазер ушло ещё $45, там 3 записи. Ресницы в общей кампании за $203 дали 14. Всего на лазер $236, на ресницы в общей кампании $203.</li>
+  </ul>
+  <p><strong>Что можно сделать.</strong></p>
+  <ul>
+    <li>Проверить страницу лазера: цена $165, кнопки записи и звонка на первом экране.</li>
+    <li>Цель на звонок по лазеру уже стоит (с ноября). Добавить цель на WhatsApp, если клиентка принимает записи там, чтобы видеть обращения вне онлайн-записи.</li>
+    <li>Перенести часть бюджета лазера в группу лазера внутри общей кампании: за $45 она дала 3 записи.</li>
+    <li>Если к 10.12 записей не будет, остановить поиск по лазеру и оставить лазер в общей кампании и бренде.</li>
+  </ul>
+</section>
+
+<section id="read" aria-labelledby="h-read">
+  <h2 id="h-read">Что видно по месяцу</h2>
+  <p><strong>Бренд.</strong> Реклама по названию салона забрала четверть расхода и дала три четверти записей. Это люди, которые уже ищут Sasha Beauty, и без рекламы часть из них ушла бы к конкурентам. Остальные 75% расхода идут на поиск новых клиентов: общая кампания и ресницы дали записи, лазер пока нет.</p>
+  <p><strong>Общая кампания</strong> привела 17 записей, а ресницы с конца месяца идут отдельной поисковой кампанией: за первую неделю 1 запись и 1 звонок.</p>
+  <p><strong>Лазер.</strong> 76 кликов на $191, записей с рекламы нет. По данным Meevo за 19.10–29.11 на лазер онлайн записались двое (15.11 и 25.11), в выгрузке Meevo нет источника записи, поэтому связать их с рекламой нельзя. Звонки и консультации вне онлайн-записи мы не видим, поэтому просим у вас данные (блок «Что нужно от вас»).</p>
+</section>
+
+<section id="done" aria-labelledby="h-done">
+  <h2 id="h-done">Что сделали в ноябре</h2>
+  <ul class="done">
+    <li><h3>Лазер: новые акции <span class="tag">16–19.11</span></h3><p>После того как вы закрыли старые акции Full body, убрали старые цены ($199, $850 / $1 700, $950 / $1 900) из объявлений, дополнительных ссылок, баннеров и бренд-кампании. Везде новые условия: First Trial $165, 6 сессий $1 200, скидка 70% на вторую зону. Black Friday добавили как повод, цены не менялись.</p></li>
+    <li><h3>Лазер: чистка запросов <span class="tag">показы</span></h3><p>Исключили из показа около 50 нецелевых запросов (конкуренты, другие города, испанский язык, лишние услуги), 7 ошибочных исключений сняли. 24.11 разрешили платить за клик больше: до этого реклама лазера показывалась примерно в одном случае из десяти возможных.</p></li>
+    <li><h3>Ресницы <span class="tag">24.11</span></h3><p>Отдельная поисковая кампания. Четыре группы: наращивание, коррекция, ламинация, корейская ламинация. Около 330 поисковых фраз, исключения лишних запросов и дополнительные ссылки под объявлением. Раньше ресницы терялись внутри общей кампании.</p></li>
+    <li><h3>Бренд <span class="tag">объявления</span></h3><p>Добавили второй вариант объявлений, дополнительные ссылки с описаниями, обновили ссылку с акцией ($165). Бюджет снизили с $6 до $4 в день с 20.11.</p></li>
+    <li><h3>Общая кампания <span class="tag">баннеры</span></h3><p>Баннеры обновлены под новые акции: 9 новых вместо 13 старых.</p></li>
+    <li><h3>Маникюр и педикюр <span class="tag">02.11</span></h3><p>Рекламу в поиске остановили, как договаривались.</p></li>
+    <li><h3>Учёт записей <span class="tag">каждую неделю</span></h3><p>Настроили отдельный учёт записей и звонков по лазеру. Каждую неделю присылали сводку и обновляли <a href="https://sterling.company/ac4f4175dd18f9ab/">страницу сверки с Meevo</a> (записи с 19.10 по 29.11).</p></li>
+  </ul>
+</section>
+
+<section id="plan" aria-labelledby="h-plan">
+  <h2 id="h-plan">План на декабрь</h2>
+  <ol class="plan">
+    <li><time datetime="2026-12-06">06.12</time><p>Смотрим, какой из двух вариантов объявлений в бренде, лазере и ресницах работает лучше, слабый заменим.</p></li>
+    <li><time datetime="2026-12-10">10.12</time><p>Подводим итоги по лазеру: выросли ли показы после повышения ставки и появились ли записи. Если записей не будет, предложим варианты: сменить подход к услуге или перераспределить бюджет на то, что приводит записи. Также разберём первые две недели ресниц: какие группы приводят записи, какие нет.</p></li>
+    <li><time datetime="2026-12-11">11.12</time><p>Убираем Black Friday из объявлений и дополнительных элементов, цены остаются. Баннеры с плашкой Black Friday заменим на нейтральные.</p></li>
+    <li><time>Весь месяц</time><p>Еженедельные сводки и сверка записей с Meevo.</p></li>
+  </ol>
+
+  <div class="ask" id="ask">
+    <h3>Что нужно от вас</h3>
+    <ol>
+      <li>Сколько лазерных визитов и консультаций было с 29.10 (запуск рекламы лазера) любым путём: звонок, WhatsApp, визит без онлайн-записи. Без этого не понять, работает ли реклама лазера вне онлайн-записи.</li>
+      <li>Какие ещё услуги можно рекламировать? Сейчас в рекламе ресницы, корейская ламинация и лазер. Маникюр, педикюр и воск отключили, когда узнали актуальные услуги. Подскажите, есть ли другие услуги (например брови, уход за лицом) и акции на них, которые салон хочет продвигать: добавим в рекламу.</li>
+      <li>Когда снимете Black Friday на сайте, дайте знать: уберём то же в рекламе.</li>
+    </ol>
+  </div>
+</section>
+
+<footer class="foot">
+  <p>Данные за последние дни Google дозаписывает, цифры месяца могут немного вырасти.</p>
+  <p>Источники: кабинет Google Ads, Google Analytics, выгрузка Meevo. Период 01.11–30.11.2026.</p>
+  <a class="btn" href="https://sterling.company/ac4f4175dd18f9ab/">Сверка записей с Meevo</a>
+</footer>
+</main>
+</div>
+</body>
+</html>
